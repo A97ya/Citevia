@@ -6,7 +6,7 @@ Citevia 是面向论文写作的 Windows 桌面参考文献管理工具，支持
 
 [下载 Citevia 最新正式版](https://github.com/A97ya/Citevia/releases/latest)
 
-- Windows 安装包：在最新发布页下载 `ReferenceStudio-Setup-4.4.exe`。
+- Windows 安装包：在最新发布页下载以 `ReferenceStudio-Setup-` 开头的 Windows 安装包。
 - 升级前保存并关闭 Word，退出 Citevia，再运行安装包覆盖升级，无须先卸载。
 - 也可以在已安装软件的“设置 → 检查更新”中获取维护版本。
 - 安装包未进行商业代码签名，请核对下载来源和发布页提供的 SHA-256。
@@ -45,6 +45,6 @@ Citevia 是面向论文写作的 Windows 桌面参考文献管理工具，支持
 
 ## 源代码与问题反馈
 
-完整应用源码随正式版本提供，请下载发布附件中的 `ReferenceStudio-Source-4.4.zip`。GitHub 自动生成的 “Source code” 压缩包仅对应当前仓库文件，不等同于完整应用源码包。
+完整应用源码随正式版本提供，请下载同一发布页中以 `ReferenceStudio-Source-` 开头的 ZIP 文件。GitHub 自动生成的 “Source code” 压缩包仅对应当前仓库文件，不等同于完整应用源码包。
 
 [报告问题或建议](https://github.com/A97ya/Citevia/issues)时，请说明软件版本、复现步骤和错误提示，不要上传密码、令牌或未经处理的私人论文内容。
